@@ -1,0 +1,74 @@
+{
+    "name": "@brio-js/mcp",
+    "version": "0.1.0-beta.0",
+    "private": true,
+    "description": "Model Context Protocol server of BrioJS: lets agents read, build, run and test a game that uses @brio-js/core.",
+    "keywords": [
+        "brio-js",
+        "game-engine",
+        "gamedev",
+        "mcp",
+        "model-context-protocol",
+        "agents",
+        "typescript"
+    ],
+    "homepage": "https://github.com/brio-js/mcp#readme",
+    "bugs": {
+        "url": "https://github.com/brio-js/mcp/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/brio-js/mcp.git"
+    },
+    "license": "MIT",
+    "author": {
+        "name": "Gustavo L. Gregorio",
+        "url": "https://github.com/glgreg"
+    },
+    "type": "module",
+    "engines": {
+        "node": ">=20"
+    },
+    "bin": {
+        "brio-mcp": "./dist/cli.js"
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "default": "./dist/index.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE.txt",
+        "CHANGELOG.md"
+    ],
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && tsc",
+        "typecheck": "tsc --noEmit && tsc -p tsconfig.tests.json && node scripts/check-type-escapes.mjs",
+        "test": "npm run build && vitest run",
+        "check": "npm run typecheck && npm test",
+        "prepack": "npm run build"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/server": "~2.6.0",
+        "zod": "^4.2.0"
+    },
+    "peerDependencies": {
+        "@brio-js/core": ">=0.4.0 <1.0.0"
+    },
+    "devDependencies": {
+        "@brio-js/core": "^0.4.0",
+        "@modelcontextprotocol/client": "~2.6.0",
+        "@types/node": "^26.6.12",
+        "prettier": "^3.10.3",
+        "typescript": "~5.9.3",
+        "vitest": "^5.1.2"
+    }
+}
