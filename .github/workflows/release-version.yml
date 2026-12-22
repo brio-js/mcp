@@ -1,0 +1,13 @@
+name: Release version
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    name: Version
+    uses: brio-js/.github/.github/workflows/release-version.yml@main

@@ -1,0 +1,23 @@
+name: Release
+
+# Publishes the package: the package.json version from main, x.y.z-next.<run> from develop. See
+# https://github.com/brio-js/.github#releasing-a-package. npm trusts this file name (trusted publishing): do not rename it.
+on:
+  push:
+    branches: [main, develop]
+    paths-ignore:
+      - "docs/**"
+      - ".keystone/**"
+
+permissions:
+  contents: write # the tag and the GitHub release
+  id-token: write # npm trusted publishing
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Release
+    uses: brio-js/.github/.github/workflows/package-release.yml@main
