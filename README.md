@@ -4,16 +4,16 @@ The [Model Context Protocol](https://modelcontextprotocol.io) server of
 [BrioJS](https://github.com/brio-js/brio-js). It connects an agent to a game project that uses `@brio-js/core`, and
 always reports on the copy of the engine that project has installed.
 
-Status: **beta**, not on npm yet. Today it has one tool, `brio_project_info`: engine version, dependencies and entry points
+Status: **beta** (npm dist-tag `next`). Today it has one tool, `brio_project_info`: engine version, dependencies and entry points
 of the project. Documentation search, running games, scene editing and screenshots come next; the order is in
 [`docs/PLAN.md`](https://github.com/brio-js/mcp/blob/main/docs/PLAN.md).
 
 ## Set up
 
-Needs Node.js 20 or newer and a project with `@brio-js/core` 0.4.0 or newer. Once the first version is published:
+Needs Node.js 20 or newer and a project with `@brio-js/core` 0.4.0 or newer:
 
 ```sh
-npm install --save-dev @brio-js/mcp
+npm install --save-dev @brio-js/mcp@next
 npx brio-mcp init
 ```
 
