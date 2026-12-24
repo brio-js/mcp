@@ -5,7 +5,7 @@ the versions follow [Semantic Versioning](https://semver.org).
 
 ## [Unreleased]
 
-## [0.1.0-beta.0] - Unpublished
+## [0.1.0-beta.0] - 2026-12-24
 
 ### Added
 
@@ -15,5 +15,5 @@ the versions follow [Semantic Versioning](https://semver.org).
 - `brio-mcp doctor`: checks Node.js, the project and the version of core.
 - A project without core, or with one out of range, stops the server with a message that names both versions and the fix.
 
-[Unreleased]: https://github.com/brio-js/mcp/commits/develop
-[0.1.0-beta.0]: https://github.com/brio-js/mcp/commits/develop
+[Unreleased]: https://github.com/brio-js/mcp/compare/v0.1.0-beta.0...develop
+[0.1.0-beta.0]: https://github.com/brio-js/mcp/releases/tag/v0.1.0-beta.0
