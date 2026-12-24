@@ -1,6 +1,6 @@
 # MCP Package Plan: `@brio-js/mcp`
 
-Status: **In progress**: M-01 is done, M-02 is next (in `brio-js/brio-js`). Decisions DL-06 and DL-07 were confirmed by the maintainer on 2026-11-16 (ADR 0006); ADR 0009 moved the package to this repository on 2026-12-22. It builds on [`MCP_GAME_AUTHORING.md`](https://github.com/brio-js/brio-js/blob/main/docs/architecture/MCP_GAME_AUTHORING.md) (state of the art, tool catalog draft, security model) and [ADR 0006](https://github.com/brio-js/brio-js/blob/main/docs/adr/0006-mcp-agentic-game-authoring.md), and changes three points of them, listed in section 2. It is Track M of [`GAME_LIFECYCLE_PLAN.md`](https://github.com/brio-js/brio-js/blob/main/docs/plans/GAME_LIFECYCLE_PLAN.md); its session rules apply. Until 2026-12-22 this file was `docs/plans/MCP_PACKAGE_PLAN.md` in `brio-js/brio-js`.
+Status: **In progress**: M-01 is done, M-02 is next (in `brio-js/core`). Decisions DL-06 and DL-07 were confirmed by the maintainer on 2026-11-16 (ADR 0006); ADR 0009 moved the package to this repository on 2026-12-22. It builds on [`MCP_GAME_AUTHORING.md`](https://github.com/brio-js/core/blob/main/docs/architecture/MCP_GAME_AUTHORING.md) (state of the art, tool catalog draft, security model) and [ADR 0006](https://github.com/brio-js/core/blob/main/docs/adr/0006-mcp-agentic-game-authoring.md), and changes three points of them, listed in section 2. It is Track M of [`GAME_LIFECYCLE_PLAN.md`](https://github.com/brio-js/core/blob/main/docs/plans/GAME_LIFECYCLE_PLAN.md); its session rules apply. Until 2026-12-22 this file was `docs/plans/MCP_PACKAGE_PLAN.md` in `brio-js/core`.
 
 ## 1. Requirement
 
@@ -50,7 +50,7 @@ templates/              project scaffold used by brio_project_create
 tests/
 ```
 
-DL-07 kept the package next to core because the bridge protocol, the introspection data and the scene schema change together with it. In two repositories, a change that needs both sides uses the same branch name in both: the downstream check of `brio-js/brio-js` builds core from the pull request and runs the checks of this repository, at that branch, against it.
+DL-07 kept the package next to core because the bridge protocol, the introspection data and the scene schema change together with it. In two repositories, a change that needs both sides uses the same branch name in both: the downstream check of `brio-js/core` builds core from the pull request and runs the checks of this repository, at that branch, against it.
 
 Package metadata:
 
@@ -292,4 +292,4 @@ Read on 2026-11-15:
 
 - [MCP specification changelog, 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28/changelog) and the [draft changelog](https://modelcontextprotocol.io/specification/draft/changelog).
 - [TypeScript SDK v2](https://ts.sdk.modelcontextprotocol.io/v2/), its [migration page for 2026-07-28](https://ts.sdk.modelcontextprotocol.io/v2/migration/support-2026-07-28) (partly read), and the [registry entry of `@modelcontextprotocol/server`](https://registry.npmjs.org/@modelcontextprotocol/server/latest).
-- Engine documents: [`MCP_GAME_AUTHORING.md`](https://github.com/brio-js/brio-js/blob/main/docs/architecture/MCP_GAME_AUTHORING.md) and the sources it lists, [ADR 0006](https://github.com/brio-js/brio-js/blob/main/docs/adr/0006-mcp-agentic-game-authoring.md), [ADR 0001](https://github.com/brio-js/brio-js/blob/main/docs/adr/0001-zero-dependency-multi-backend-renderer.md), `TODO.md` section 10.
+- Engine documents: [`MCP_GAME_AUTHORING.md`](https://github.com/brio-js/core/blob/main/docs/architecture/MCP_GAME_AUTHORING.md) and the sources it lists, [ADR 0006](https://github.com/brio-js/core/blob/main/docs/adr/0006-mcp-agentic-game-authoring.md), [ADR 0001](https://github.com/brio-js/core/blob/main/docs/adr/0001-zero-dependency-multi-backend-renderer.md), `TODO.md` section 10.
