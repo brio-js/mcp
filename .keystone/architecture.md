@@ -16,7 +16,7 @@ The stone of the repository holds the design decisions, invariants and contracts
 
 ## 3. Integration Points
 
-- **Engine**: `@brio-js/core` from npm. `brio-js/brio-js` runs the checks of this repository against its pull requests
+- **Engine**: `@brio-js/core` from npm. `brio-js/core` runs the checks of this repository against its pull requests
   (downstream check), so a breaking engine change is seen before it is released.
 - **CI**: `.github/workflows/` calls the reusable workflows of `brio-js/.github`.
 - **Distribution**: npm, through `release.yml` (stable versions from `main`, `next` prereleases from `develop`).

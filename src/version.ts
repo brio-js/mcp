@@ -1,5 +1,5 @@
 /** Version of this package. A test keeps it equal to `package.json`. */
-export const BRIO_MCP_VERSION = "0.1.0-beta.0";
+export const BRIO_MCP_VERSION = "0.1.0-beta.1";
 
 /** The `@brio-js/core` versions this package works with: `min` included, `below` excluded. Equal to the peer range. */
 export const CORE_RANGE = { min: "0.4.0", below: "1.0.0" } as const;
